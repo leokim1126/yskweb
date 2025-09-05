@@ -1,0 +1,6 @@
+---
+- name: Demo Web
+  hosts: localhost
+  roles:
+    - demoweb
+git init
